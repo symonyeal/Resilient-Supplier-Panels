@@ -5,7 +5,7 @@
 
 pub mod audit;
 pub mod bench;
-pub mod bits;
+pub use transversal::word as bits;
 pub mod catalog;
 pub mod certify;
 pub mod change;
@@ -23,8 +23,8 @@ pub mod quotient;
 pub mod report;
 pub mod run;
 pub mod solve;
-#[allow(clippy::collapsible_if)] // Keep the pinned thesis transcription unchanged.
-pub mod thesis;
+pub use transversal::dual as thesis;
+pub use transversal::with_width;
 pub mod verdicts;
 pub mod xlsx;
 

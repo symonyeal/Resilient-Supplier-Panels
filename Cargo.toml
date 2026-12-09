@@ -15,6 +15,7 @@ miniz_oxide = "0.8"
 roxmltree = "0.20"
 serde_json = { version = "1", features = ["preserve_order", "float_roundtrip"] }
 sha2 = "0.10"
+transversal = { git = "https://github.com/symonyeal/Optimization-Kernels", rev = "f13da2c726a908ec1d1d8ef5b1af0abea246984d" }
 
 [profile.release]
 opt-level = 3
