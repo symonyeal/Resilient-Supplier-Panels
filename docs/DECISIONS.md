@@ -13,7 +13,7 @@ Each entry gives the decision, the alternatives, the evidence and the date.
   its archive.
 
 **The thesis algorithms are ported line for line, not imported** (2026-10-25).
-- `src/thesis/` follows `fka`/`fkb` at `1bb9de4`: canonical term order, tie-breaks,
+- `transversal::dual` (Optimization-Kernels, formerly `src/thesis/`) follows `fka`/`fkb` at `1bb9de4`: canonical term order, tie-breaks,
   conditions and the dualisation loop. The evidence is exact agreement with the thesis code
   on 300 random instances and the 88 seed-1 instances: Berge families, FK-B output order and
   node counts per pass, FK-A tree and DAG node counts, and the conflicting assignment of a

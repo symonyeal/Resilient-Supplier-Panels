@@ -78,7 +78,7 @@ The site opens from `site/index.html` with no server or network; Plotly basic 4.
 | Read qualifications and preserve provenance | `src/xlsx.rs`, `src/qbl.rs`, `src/catalog.rs`, `src/audit.rs` |
 | Failure model and scenario hypergraph | `src/instance.rs` |
 | Minimum and ordered enumeration | `src/solve.rs` |
-| Thesis algorithms: Berge, FK-A, FK-B | `src/thesis/` |
+| Thesis algorithms: Berge, FK-A, FK-B | `transversal::dual` in [Optimization-Kernels](https://github.com/symonyeal/Optimization-Kernels), pinned in `Cargo.toml` |
 | Specialist enumerator and class count | `src/mmcs.rs`, `src/quotient.rs` |
 | Certify from the matrix | `src/certify.rs` |
 | Versioned documents and data | `src/contracts.rs`, `src/data.rs`, `src/json.rs` |
